@@ -9,6 +9,11 @@ rg_details = {
     location = "central india"
   }
 
+    rg3 ={
+    name = "prodrg459"
+    location = "central india"
+  }
+
 }
 
 stg_detailes = {
